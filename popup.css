@@ -1,0 +1,29 @@
+:root { color-scheme: light; --ink:#1B2233; --muted:#5B6577; --line:#D5DBE6; --fill:#F3F5F9; --blue:#2563EB; --blue-hover:#1D4ED8; }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; padding: 16px; color: var(--ink); background: #fff;
+  font: 13px/1.45 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.brand { display: flex; align-items: center; gap: 8px; }
+.mark { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; background: var(--blue); }
+.name { font-weight: 800; letter-spacing: .02em; font-size: 14px; }
+.ver { font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 5px; padding: 2px 6px; }
+.tagline { margin: 0 0 12px; color: var(--muted); }
+kbd { font: 700 11px ui-monospace, Consolas, monospace; padding: 1px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--fill); }
+button { font: inherit; cursor: pointer; }
+.primary, .secondary { width: 100%; height: 36px; border-radius: 9px; font-weight: 700; }
+.primary { border: 1px solid var(--blue); background: var(--blue); color: #fff; }
+.primary:hover { background: var(--blue-hover); }
+.secondary { margin-top: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+.secondary:hover { background: var(--fill); }
+.msg { min-height: 16px; margin: 8px 0 0; font-size: 12px; color: #B42318; }
+h2 { margin: 16px 0 8px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.field { display: grid; gap: 4px; margin-bottom: 10px; }
+.field > span { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--muted); }
+output { font-weight: 500; font-variant-numeric: tabular-nums; }
+select { width: 100%; height: 32px; padding: 0 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--fill); color: var(--ink); }
+input[type="range"] { width: 100%; accent-color: var(--blue); }
+.check { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 10px; cursor: pointer; }
+.check input { margin-top: 3px; accent-color: var(--blue); }
+.note { margin: 8px 0 0; font-size: 11.5px; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+textarea { width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--fill); color: var(--ink); font: inherit; resize: vertical; }
